@@ -4,7 +4,7 @@ Prism is licensed under the GNU General Public License v3.0. This license allows
 
 ## 📜 GNU General Public License v3.0
 
-Prism - Kodi Anime Addon
+Prism - All-in-One Kodi Addon
 
 Copyright (C) 2025 TeamOtaku
 
@@ -16,9 +16,9 @@ You should have received a copy of the GNU General Public License along with thi
 
 ## ⚠️ Disclaimer
 
-Prism is and always will be free and open-source. None of its code and resources may be sold or redistributed for any commercial purposes.
-This addon and its developers **DO NOT** host, create, or distribute any of the content displayed in the addon, it simply scrapes ad-financed public websites. It is the responsibility of the user to ensure that they are following all applicable laws and regulations in their country.
-This addon and its developers are not in any way affiliated with Team Kodi or any of the sites and providers used in the addon.
+Prism is a **media hub and playback platform**. It does **not** include, host, or distribute scrapers or streaming content. Users may optionally install third-party provider packages at their own discretion. Prism and its developers do **not** endorse, maintain, or take responsibility for any third-party provider package.
+
+Users are responsible for complying with all applicable laws and regulations in their country. Prism and its developers are not affiliated with Team Kodi, Simkl, or any third-party services used with the addon.
 
 ## 📄 Additional Information
 
@@ -28,7 +28,7 @@ For more details, you can read the full text of the [GNU General Public License 
 
 If you have any questions about the license, feel free to reach out:
 
-- 💬 Discord: The Steampunk Owl#3126
+- 💬 **Discord:** The Steampunk Owl
 - 🔑 Keybase: [Goldenfreddy0703](https://keybase.io/goldenfreddy0703)
 - 🐛 Bug Reports & Troubleshooting: [Github Issues](https://github.com/Goldenfreddy0703/Prism/issues)
 - 🌐 Join the Addons4Kodi Discord for Prism Support: https://discord.gg/SqX7buB

@@ -1,6 +1,8 @@
-## 🎌 Prism - Kodi Anime Addon
+## 🎌 Prism — All-in-One Kodi Addon
 
-Welcome to the official wiki for Prism! Prism is an all in one powerful streaming addon for Kodi. It is a fork of Seren, originally created by [Nixgates](https://github.com/Nixgates), and has been rebuilt from the ground up by Team Prism for better performance, stability, and customization.
+Welcome to the official wiki for **Prism**! Prism is an all-in-one Kodi addon for **Movies**, **TV Shows**, and **Anime**. It is a community-maintained fork of [Seren](https://github.com/nixgates/plugin.video.seren), originally created by [Nixgates](https://github.com/nixgates), rebuilt for better performance, anime support, Simkl integration, and customization.
+
+> **Early release:** Prism is available for testing. Some devices (e.g. Apple TV, Xbox) may have edge-case bugs — please report them via [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues).
 
 ## 📚 Wiki Pages
 
@@ -16,58 +18,51 @@ Welcome to the official wiki for Prism! Prism is an all in one powerful streamin
 
 ## 🌟 Features
 
-* Compatible with Kodi 20 and higher (addon requires Kodi 20+)
-
-* Supports Simkl Watchlist
-
-* Flexible Streaming Options (Debrid Services & Embed Sources)
-
-* High-Quality Metadata & Artwork
-
-* Intro & Outro Skip Support
-
-* 'Playing Next' Dialog Support
-
-* Calendar Integration
-
-* Audio & Subtitle Customization
-
-* Theme Support & Icons
-
-* Built-in Troubleshooting Tools
+* **All-in-one media hub** — Movies, TV Shows, and Anime from one addon
+* **Kodi 20+** — Compatible with Nexus, Omega, and Pulsar (Kodi 19 and earlier are not supported)
+* **Simkl integration** — Watchlists, progress, ratings, Next Up, libraries, and calendar sync
+* **Flexible playback** — Local files, optional debrid services, or third-party provider packages
+* **Discover** — Curated lists for movies, TV, and anime
+* **Audio & subtitle customization** — Per-playback audio and subtitle settings
+* **Language settings** — Control metadata and UI language preferences
+* **Advanced sort & filter** — Quality, 3D, 60fps, and more
+* **Smart Play** — Resume, shuffle, play from random, skip intro/outro
+* **Playing Next dialog** — Seamless episode transitions
+* **Theme support** — Install third-party themes via Theme Manager
+* **Provider package system** — Install third-party provider packages; developers can build their own
+* **Built-in troubleshooting tools** — Cache, database rebuild, and provider manager
 
 ## 🔧 Installation & Updates
 
-For detailed installation and update instructions, refer to the Installation & Updates page.
+For detailed installation and update instructions, see the [Installation & Updates](Installation-&-Updates) page.
 
-Quick Install:
+**Quick install:**
 
-1. 📥 Download repository: [repository.prism](https://github.com/Goldenfreddy0703/repository.prism/blob/master/repository.prism-1.0.zip?raw=true)
-
-1. 📂 Install via Kodi File Manager by adding the source: https://goldenfreddy0703.github.io/repository.prism
+1. 📂 Add source in Kodi File Manager: `https://goldenfreddy0703.github.io/repository.prism`
+2. 📥 Install **repository.prism** from zip
+3. ✅ Install from **Prism Repository** in this order:
+   - **Context Prism** (required)
+   - **Prism**
 
 ## 📞 Contact & Support
 
-If you run into any issues, feel free to reach out:
-
-* 💬 Discord: The Steampunk Owl#3126
-
-* 🔑 Keybase: [Goldenfreddy0703](https://keybase.io/goldenfreddy0703)
-
-* 🐛 Bug Reports & Troubleshooting: [Github Issues](https://github.com/Goldenfreddy0703/Prism/issues)
-
-* 🌐 Join the Addons4Kodi Discord for Prism Support: https://discord.gg/SqX7buB
+* 💬 **Discord:** The Steampunk Owl
+* 🔑 **Keybase:** [Goldenfreddy0703](https://keybase.io/goldenfreddy0703)
+* 🐛 **Bug Reports:** [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues)
+* 🌐 **Community Support:** [Addons4Kodi Discord](https://discord.gg/SqX7buB)
 
 ## 🤝 Contributing
 
-Prism is a community-driven project. Contributions are welcome! If you're interested in helping with development or support, feel free to submit a PR or contact the team.
+Prism is a community-driven project. Contributions are welcome! See the [Contributing](Contributing) page for guidelines.
 
 ## ⚠️ Disclaimer
 
-Prism is and always will be free and open-source. None of its code and resources may be sold or redistributed for any commercial purposes.
-This addon and its developers **DO NOT** host, create, or distribute any of the content displayed in the addon, it simply scrapes ad-financed public websites. It is the responsibility of the user to ensure that they are following all applicable laws and regulations in their country.
-This addon and its developers are not in any way affiliated with Team Kodi or any of the sites and providers used in the addon.
+Prism is and always will be **free and open-source**. None of its code or resources may be sold or redistributed for commercial purposes.
+
+Prism is a **media hub and playback platform**. It does **not** include, host, or distribute scrapers or streaming content. Users may optionally install **third-party provider packages** at their own discretion. Prism and its developers do **not** endorse, maintain, or take responsibility for any third-party provider package.
+
+Users are responsible for complying with all applicable laws and regulations in their country. Prism and its developers are not affiliated with Team Kodi, Simkl, or any third-party services used with the addon.
 
 ## 📜 License
 
-Prism is licensed under the GPL-3.0 License. Read more [here](https://opensource.org/licenses/GPL-3.0).
+Prism is licensed under the [GPL-3.0 License](https://opensource.org/licenses/GPL-3.0). Read more on the [License](License) page.

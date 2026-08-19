@@ -2,6 +2,23 @@
 
 Prism supports fully custom themes (skins) for its built-in windows. This page covers everything you need to build, package, and distribute your own Prism theme.
 
+## 🌈 Community Themes
+
+The following community-maintained themes are available for popular Kodi skins. Install via **Prism → Tools → Theme Manager → Install Theme → Web Location**.
+
+| Theme | Kodi Skin | Repository |
+|-------|-----------|------------|
+| prism.theme.az | Artic Zephyr | [github.com/Goldenfreddy0703/prism.theme.az](https://github.com/Goldenfreddy0703/prism.theme.az) |
+| prism.theme.auramod | AuraMod | [github.com/Goldenfreddy0703/prism.theme.auramod](https://github.com/Goldenfreddy0703/prism.theme.auramod) |
+| prism.theme.ah2 | Artic Horizon 2 | [github.com/Goldenfreddy0703/prism.theme.ah2](https://github.com/Goldenfreddy0703/prism.theme.ah2) |
+| prism.theme.af | Artic Fuse | [github.com/Goldenfreddy0703/prism.theme.af](https://github.com/Goldenfreddy0703/prism.theme.af) |
+| prism.theme.af2 | Artic Fuse 2 | [github.com/Goldenfreddy0703/prism.theme.af2](https://github.com/Goldenfreddy0703/prism.theme.af2) |
+| prism.theme.af3 | Artic Fuse 3 | [github.com/Goldenfreddy0703/prism.theme.af3](https://github.com/Goldenfreddy0703/prism.theme.af3) |
+
+Community themes skin most Prism windows (SmartPlay, scraping, source select, resolving, provider manager, and more). Windows not included in a theme fall back to the Prism Default skin. Themes for Artic Horizon 2 and Artic Fuse 3 do not include `custom_providers.xml` and will use the default for that window.
+
+---
+
 ## 📁 Folder Structure
 
 To create a theme for Prism, you must first create the correct folder structure in your theme's root:
@@ -240,7 +257,7 @@ One of the easiest ways to distribute Prism themes is to host them on GitHub. If
 
 `https://www.github.com/YOUR_USERNAME/YOUR_REPOSITORY/zipball/YOUR_BRANCH`
 
-The final `YOUR_BRANCH` placeholder will be `master` in most cases, but can be used with different branches in order to distribute multiple versions (testing, different skin support, etc...) of your theme.
+The final `YOUR_BRANCH` placeholder will typically be `main`, but can be used with different branches to distribute multiple versions (testing, different skin support, etc.) of your theme.
 
 ## 📦 Distributing via Zip
 

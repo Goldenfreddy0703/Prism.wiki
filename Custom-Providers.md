@@ -2,6 +2,8 @@
 
 Prism allows you to install and develop custom provider modules, letting you connect to multiple online/offline services for source scraping. This page covers how to develop and package your own provider packages.
 
+> **Important:** Prism does not bundle, host, or distribute any provider packages. All packages are third-party and installed by users at their own discretion. Prism does not endorse or support any specific package.
+
 ## 🛠️ Developing Custom Providers
 
 ### Meta File

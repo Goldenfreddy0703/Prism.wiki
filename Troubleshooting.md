@@ -1,47 +1,65 @@
 ## 🛠️ Troubleshooting
 
-### If Crashing/Metadata/Scraping/Playback/Features is not working, do these fixes
+### 🔧 General fixes
 
-Open the addon and head to the tools menu at the very bottom:
+If crashing, metadata, scraping, playback, or features are not working, try these in order:
+
+Open Prism and go to **Tools**:
 - **Clear Cache**
 - **Rebuild Database**
-- **Wipe Addon Data** (This is Optional)
-- **Reinstall The Addon** (This Fixes Most Issues)
-- **Reinstall InputStream Adaptive** (This Fixes Most Crashing Issues)
-- **Reinstall Kodi** (This is Optimal if nothing solves your issue) 
+- **Wipe Addon Data** (optional — resets local data)
+- **Reinstall The Addon** (fixes most issues)
+- **Reinstall InputStream Adaptive** (fixes most crashing issues)
+- **Reinstall Kodi** (last resort)
 
-Connection issues can also be the cause as well:
-- Unplug your device and plug it back in
-- Unplug your router and plug it back in
-- Disable IPV6 on either your router or device
-- Mess with your Kodi Cache Settings
+Connection issues can also be the cause:
+- Restart your device and router
+- Disable IPv6 on your router or device
+- Adjust Kodi cache settings
 
-### If You Do Not See Premiumize, Real-Debrid, AllDebrid, Debrid-Linkn TorBox Sources, do these fixes
+### ☁️ Debrid sources not appearing
 
-Reconfigure your accounts again in addon settings:
+Reconfigure your accounts in **Prism → Settings → Accounts**:
 ![Accounts](https://user-images.githubusercontent.com/62456796/192692217-71f37e01-ab11-4a77-ba7d-d2956a10272e.png)
-- Make sure they are authorized by looking at the Username.
 
-### If you are a Verizon user or have a bad ISP, enable Nyaa Alt in the Provider Settings
-![image](https://user-images.githubusercontent.com/62456796/166987851-a153cc6e-34eb-488d-978a-051325414e89.png)
+Supported services: Real-Debrid, Premiumize, AllDebrid, TorBox, and Offcloud. Make sure each account shows as authorized (username visible).
 
-* Verizon blocks torrent sites like [Nyaa.si](https://nyaa.si/) and [Mangadex](https://mangadex.org/). Luckily we have Animetosho and a Nyaa Alt Provider to satisfy your anime needs.
+### 🔍 Provider / scraping issues
 
-### If Your Playing Next Dialog isn't showing, do these fixes
+If sources are not being found:
+- Verify you have installed and enabled third-party provider packages (Prism does not include any by default)
+- Check individual provider settings in **Provider Manager**
+- Some providers offer proxy or alternate endpoints for ISP blocks — enable these in provider settings if available
+- Try **Clear Cache** and **Rebuild Database**
 
-Make sure you have your Kodi video settings set to the default setting like I have, otherwise, playnext will not work all the time.
+### ▶️ Playing Next dialog not showing
+
+Make sure your Kodi video settings match the defaults, otherwise Play Next may not work consistently:
 ![Media Settings](https://user-images.githubusercontent.com/62456796/217864861-8b1a01ac-aa2d-4d6b-b0b7-ccbac7b25831.png)
 
-### If Watchlist Is Not Updating, do these fixes
+### 📋 Watchlist not updating
 
-In case you guys are having issues with the Watchlist, authorize them again by logging in again:
+Re-authorize Simkl in **Prism → Settings → Accounts**:
 ![Watchlist](https://user-images.githubusercontent.com/62456796/192693592-f4901249-5799-41b9-b014-74436cc7ad70.png)
-- If you're still getting errors, change Watchlist to Update to something else.
 
+If errors persist, adjust watchlist sync settings.
 
-### If you have a bad ISP or region problem, enable this
+### 🌐 ISP or region issues
 
-Enable any provider proxies that show like below:
+Enable provider proxies in individual provider settings if available:
 ![Bad ISP or region problem](https://telegra.ph/file/093b989ae7c09f3adb2d1.png)
-- If this problem doesn't solve, you should change your DNS for sure.
-- This method is for lazy people to change DNS or troubleshooting solver in Android TV.
+
+If problems continue, try changing your DNS settings.
+
+### 📱 Device-specific issues
+
+Prism is in early release. Some devices may have edge-case bugs:
+
+| Device | Known issues |
+|--------|-------------|
+| **Apple TV** | Report issues on [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues) with device model and Kodi version |
+| **Xbox** | Report issues on [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues) with device model and Kodi version |
+| **Android TV / Fire TV** | Generally supported; try clearing cache and rebuilding database first |
+| **Windows / Linux / macOS** | Generally supported |
+
+When reporting device-specific bugs, include your Kodi version, Prism version, device model, and steps to reproduce.

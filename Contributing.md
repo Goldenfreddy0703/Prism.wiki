@@ -61,7 +61,7 @@ If you would like to contribute to the documentation, please follow the same ste
 ## 📞 Contact
 
 If you have any questions about contributing, feel free to reach out:
-- **Discord**: The Steampunk Owl#3126
+- 💬 **Discord:** The Steampunk Owl
 - **Keybase**: [Goldenfreddy0703](https://keybase.io/goldenfreddy0703)
 
 Thank you for your interest in contributing to Prism! Your help is greatly appreciated.

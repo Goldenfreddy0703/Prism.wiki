@@ -2,56 +2,70 @@
 
 ### What is Prism?
 
-Prism is a powerful streaming addon for Kodi. It allows you to stream anything from various sources.
+Prism is an all-in-one Kodi addon for Movies, TV Shows, and Anime. It is a community-maintained fork of Seren with Simkl integration, discover browsing, themes, and a modular provider package system.
 
 ### How do I install Prism?
 
-Detailed installation instructions can be found on the [Installation & Updates](Installation-&-Updates) page.
+See the [Installation & Updates](Installation-&-Updates) page. Install **Context Prism** first, then **Prism**, from the Prism Repository.
 
 ### How do I update Prism?
 
-Instructions for updating the addon are available on the [Installation & Updates](Installation-&-Updates) page.
+Instructions are on the [Installation & Updates](Installation-&-Updates) page. After updating, clear cache and rebuild the database if needed (Prism → Tools).
 
-### How do I configure my simkl watchlists?
+### Do I need Trakt?
 
-You can configure your simkl watchlists by going to the addon settings in the accounts catagory
+No. Prism uses **Simkl** for watchlists, progress, and library sync — not Trakt.
 
-### How do I install a new provider?
+### Do I need a debrid account?
 
-In the settings menu of Prism you will find a **Providers** tab. Inside this tab you will find the **Manage Provider Packages** option, which lets you install a new provider package. See the [Custom Providers](Custom-Providers) page for more detail.
+No. Debrid is optional. You can play local files, browse your debrid cloud (if configured), or use third-party provider packages. Debrid services supported include Real-Debrid, Premiumize, AllDebrid, TorBox, and Offcloud.
+
+### Does Prism include scrapers?
+
+No. Prism does **not** bundle, host, or distribute scrapers. Third-party provider packages are installed separately by users via **Provider Manager** at their own discretion. Prism does not endorse or support any specific provider package.
+
+### How do I configure my Simkl watchlist?
+
+Go to **Prism → Settings → Accounts** and authorize Simkl. Configure watchlist sync options in the same section.
+
+### How do I install a provider package?
+
+Go to **Prism → Tools → Provider Manager → Install Package**. You can install from a web URL or browse to a local zip file. See [Custom Providers](Custom-Providers) for developers who want to build their own packages.
 
 ### How do I manage my providers?
 
-Within Prism's settings, open the **Providers** tab and choose **Manage Provider Packages**. From there you can enable/disable individual providers inside a package, enable/disable entire provider packages, install or uninstall packages, and toggle automatic provider updates. You can also manually run **Check For Updates** for your installed packages.
+Open **Prism → Tools → Provider Manager** to enable/disable individual providers, install or uninstall packages, and check for updates.
 
-### Why is Prism not scraping any sources?
+### Why is Prism not finding any sources?
 
-Ensure that your internet connection is stable and that the providers you have are installed in the settings.
+- Ensure your internet connection is stable
+- Verify that you have installed and enabled third-party provider packages (Prism does not include any by default)
+- Check that your debrid account is authorized if using debrid sources (Settings → Accounts)
+- Try **Prism → Tools → Clear Cache** and **Rebuild Database**
 
 ### Why is my watchlist not updating?
 
-Reauthorize your simkl watchlist in the addon settings and ensure that the watchlist update settings are configured correctly.
+Re-authorize Simkl in **Settings → Accounts** and verify watchlist sync settings are enabled.
 
-### Prism won't show me season or episode lists and instead begins playing automatically?
+### Prism won't show season or episode lists and instead begins playing automatically?
 
-This is controlled by your playback settings. In **Settings > Playback**, set the **Movie Play Style** and **Episode Play Style** to **Source Select** if you'd like to choose a source instead of having one auto-play. To stop Prism from jumping straight into the next unwatched episode, disable **Auto Resume Shows from Next Unwatched Episode** under **Playback > Resume**.
+In **Settings → Playback**, set **Movie Play Style** and **Episode Play Style** to **Source Select** if you want to choose a source manually. To stop auto-resuming to the next episode, disable **Auto Resume Shows from Next Unwatched Episode** under **Playback → Resume**.
 
-### My settings or data seem corrupted or reset. What do I do?
+### My settings or data seem corrupted. What do I do?
 
-Open the **Tools** menu (or **Settings > Shortcuts**) and try **Rebuild Database**, which fixes most issues. If problems persist, you can use **Wipe Addon Data** to reset Prism to a clean state (note this clears your local data and you'll need to re-authorize your accounts). See the [Troubleshooting](Troubleshooting) page for more fixes.
+Go to **Prism → Tools** and try **Rebuild Database**. If problems persist, use **Wipe Addon Data** (this resets local data — you'll need to re-authorize accounts). See [Troubleshooting](Troubleshooting) for more.
 
-### I'm experiencing an issue while using Prism. Where can I get help?
+### Where can I get help?
 
-Start with the [Troubleshooting](Troubleshooting) page, which covers the most common fixes. You can also get help from the community on the Addons4Kodi Discord, or reach out directly via the channels on the [Contact & Support](Contact-&-Support) page.
+- [Troubleshooting](Troubleshooting) page
+- [Addons4Kodi Discord](https://discord.gg/SqX7buB)
+- [Contact & Support](Contact-&-Support) page
+- [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues)
 
-### How do I report a bug or get support?
+### Can I use Prism to illegally view copyrighted material?
 
-You can report bugs or get support by reaching out on Discord, Keybase, or GitHub Issues. Contact information is available on the [Contact & Support](Contact-&-Support) page.
+Prism and its developers do not condone the use of the addon or any third-party provider packages to access illegal copyright content. No assistance will be given to users identified to be using Prism for illegal purposes. Please respect copyright laws applicable in your country.
 
-### Can i use Prism to illegally view copyrighted material?
+### How do I contribute?
 
-I will not, and nor will I condone the use of Prism or any custom providers to view illegal copyright content. No assistance will be given to any user that I identify to be using Prism for illegal purposes. Please respect copyrighted work and any laws applicable to yourself whilst using Prism.
-
-### How do I contribute to the Prism project?
-
-Contributions are welcome! You can submit pull requests or contact the team for more information. Guidelines are available on the [Contributing](Contributing) page.
+See the [Contributing](Contributing) page for bug reports, feature requests, and pull request guidelines.

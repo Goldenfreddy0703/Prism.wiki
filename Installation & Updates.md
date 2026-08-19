@@ -2,65 +2,67 @@
 
 To install the Prism Kodi addon, follow these steps:
 
-1. **Download the Repository**
-   - 📥 Download the repository zip file: [repository.prism](https://github.com/Goldenfreddy0703/repository.prism/blob/master/repository.prism-1.0.zip?raw=true)
+1. **Add the Repository Source**
+   - Open Kodi and go to **Settings → File Manager → Add source**
+   - Enter this URL: `https://goldenfreddy0703.github.io/repository.prism`
+   - Name the source (e.g. "Prism Repo") and click **OK**
 
-2. **Install via Kodi File Manager**
-   - Open Kodi and go to the **Settings** menu.
-   - Select **File Manager**.
-   - Click on **Add Source**.
-   - Enter the following URL: `https://goldenfreddy0703.github.io/repository.prism`
-   - Name the source (e.g., "Prism Repo") and click **OK**.
+2. **Install the Repository**
+   - Go to **Add-ons → Install from zip file**
+   - Select the source you added (e.g. "Prism Repo")
+   - Install **repository.prism**
 
-3. **Install the Repository**
-   - Go back to the **Settings** menu.
-   - Select **Add-ons**.
-   - Click on **Install from zip file**.
-   - Select the source you added (e.g., "Prism Repo").
-   - Choose the repository zip file you downloaded earlier.
+   Alternatively, download the zip directly:
+   - 📥 [repository.prism-1.0.zip](https://github.com/Goldenfreddy0703/repository.prism/raw/refs/heads/main/repo/zips/repository.prism/repository.prism-1.0.zip)
 
-4. **Install the Prism Addon**
-   - Go back to the **Add-ons** menu.
-   - Select **Install from repository**.
-   - Choose the **Prism Repository**.
-   - Select **Video add-ons**.
-   - Find and install the **Prism** addon.
+3. **Install Context Prism** *(required)*
+   - Go to **Add-ons → Install from repository → Prism Repository**
+   - Find and install **Context Prism** (`context.prism`)
+
+4. **Install Prism**
+   - Still in **Prism Repository**, find and install **Prism** (`plugin.video.prism`)
+
+5. **Configure Prism**
+   - Open Prism settings to set up Simkl, playback options, and preferences
+   - See the [Configuration](Configuration) page for a full settings guide
+
+> **Early release:** Some devices (e.g. Apple TV, Xbox) may have edge-case bugs. Report issues on [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues).
 
 ## 🔄 Updates
 
-To keep the Prism addon up to date, follow these steps:
+To keep Prism up to date:
 
-1. **Enable Auto-Updates**
-   - Open Kodi and go to the **Add-ons** menu.
-   - Select **My add-ons**.
-   - Choose **Video add-ons**.
-   - Find the **Prism** addon and open its settings.
-   - Enable the **Auto-update** option.
+1. **Auto-Updates (Recommended)**
+   - Prism updates automatically when installed from the repository
+   - Ensure auto-update is enabled for addons in Kodi settings
 
 2. **Manual Update**
-   - If you prefer to update manually, go to the **Add-ons** menu.
-   - Select **Install from repository**.
-   - Choose the **Prism Repository**.
-   - Select **Video add-ons**.
-   - Find the **Prism** addon and click **Update**.
+   - Go to **Add-ons → My add-ons → Video add-ons → Prism**
+   - Select **Update** if a new version is available
+   - Or reinstall from **Prism Repository**
+
+3. **After Updates**
+   - Some updates require clearing cache and rebuilding the database
+   - Go to **Prism → Tools → Clear Cache** and **Prism → Tools → Rebuild Database**
 
 ## 🛠️ Troubleshooting Installation Issues
 
-If you encounter any issues during installation, try the following:
+If you encounter issues during installation:
 
-1. **Check Internet Connection**
-   - Ensure your device is connected to the internet.
+1. **Check your internet connection** — Ensure your device is online
 
-2. **Verify Repository URL**
-   - Double-check the repository URL for any typos.
+2. **Verify the repository URL** — Double-check for typos:
+   ```
+   https://goldenfreddy0703.github.io/repository.prism
+   ```
 
-3. **Clear Kodi Cache**
-   - Go to **Settings** > **File Manager** > **Profile Directory** > **Database**.
-   - Delete the `Addons27.db` file and restart Kodi.
+3. **Clear Kodi cache**
+   - Use **Prism → Tools → Clear Cache** after installation
+   - Or restart Kodi and try again
 
-4. **Contact Support**
-   - If you still have issues, reach out for support:
-     - 💬 Discord: The Steampunk Owl#3126
-     - 🔑 Keybase: [Goldenfreddy0703](https://keybase.io/goldenfreddy0703)
-     - 🐛 Bug Reports & Troubleshooting: [Github Issues](https://github.com/Goldenfreddy0703/Prism/issues)
-     - 🌐 Join the Addons4Kodi Discord for Prism Support: https://discord.gg/SqX7buB
+4. **Install order matters** — Always install **Context Prism** before **Prism**
+
+5. **Contact support** if issues persist:
+   - [Troubleshooting](Troubleshooting) page
+   - [GitHub Issues](https://github.com/Goldenfreddy0703/Prism/issues)
+   - [Addons4Kodi Discord](https://discord.gg/SqX7buB)
