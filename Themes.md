@@ -8,14 +8,24 @@ The following community-maintained themes are available for popular Kodi skins. 
 
 | Theme | Kodi Skin | Repository |
 |-------|-----------|------------|
-| prism.theme.az | Artic Zephyr | [github.com/Goldenfreddy0703/prism.theme.az](https://github.com/Goldenfreddy0703/prism.theme.az) |
-| prism.theme.auramod | AuraMod | [github.com/Goldenfreddy0703/prism.theme.auramod](https://github.com/Goldenfreddy0703/prism.theme.auramod) |
-| prism.theme.ah2 | Artic Horizon 2 | [github.com/Goldenfreddy0703/prism.theme.ah2](https://github.com/Goldenfreddy0703/prism.theme.ah2) |
-| prism.theme.af | Artic Fuse | [github.com/Goldenfreddy0703/prism.theme.af](https://github.com/Goldenfreddy0703/prism.theme.af) |
-| prism.theme.af2 | Artic Fuse 2 | [github.com/Goldenfreddy0703/prism.theme.af2](https://github.com/Goldenfreddy0703/prism.theme.af2) |
-| prism.theme.af3 | Artic Fuse 3 | [github.com/Goldenfreddy0703/prism.theme.af3](https://github.com/Goldenfreddy0703/prism.theme.af3) |
+| prism.theme.af3 | Arctic Fuse 3 | [github.com/Goldenfreddy0703/prism.theme.af3](https://github.com/Goldenfreddy0703/prism.theme.af3) |
+| prism.theme.af2 | Arctic Fuse 2 | [github.com/Goldenfreddy0703/prism.theme.af2](https://github.com/Goldenfreddy0703/prism.theme.af2) |
+| prism.theme.ah2 | Arctic Horizon 2 | [github.com/Goldenfreddy0703/prism.theme.ah2](https://github.com/Goldenfreddy0703/prism.theme.ah2) |
+| prism.theme.az2r | Arctic Zephyr 2 - Resurrection | [github.com/Goldenfreddy0703/prism.theme.az2r](https://github.com/Goldenfreddy0703/prism.theme.az2r) |
+| prism.theme.az | Arctic: Zephyr - Reloaded | [github.com/Goldenfreddy0703/prism.theme.az](https://github.com/Goldenfreddy0703/prism.theme.az) |
+| prism.theme.auramod | AuraMOD | [github.com/Goldenfreddy0703/prism.theme.auramod](https://github.com/Goldenfreddy0703/prism.theme.auramod) |
+| prism.theme.bingie | Bingie Mod | [github.com/Goldenfreddy0703/prism.theme.bingie](https://github.com/Goldenfreddy0703/prism.theme.bingie) |
 
-Community themes skin most Prism windows (SmartPlay, scraping, source select, resolving, provider manager, and more). Windows not included in a theme fall back to the Prism Default skin. Themes for Artic Horizon 2 and Artic Fuse 3 do not include `custom_providers.xml` and will use the default for that window.
+These themes cover every Prism window and use the fonts, colors and images of their Kodi skin, so install the one that matches your skin. They need Prism 5.0.96 or newer. Windows that a theme leaves out fall back to Prism Default.
+
+## 🏠 Built-in Themes
+
+Two themes come with Prism and work on any Kodi skin. Pick them in **Prism → Tools → Theme Manager**:
+
+| Theme | Look |
+|-------|------|
+| Prism Default | The current Prism look, inspired by Simkl |
+| Prism Classic | The original look Prism inherited from Seren |
 
 ---
 
@@ -29,15 +39,26 @@ To create a theme for Prism, you must first create the correct folder structure 
     └── skins
         ├── Default
         |   ├── 1080i
+        |   |   ├── auth_progress.xml
+        |   |   ├── color_picker.xml
         |   |   ├── configure_provider_package.xml
+        |   |   ├── download_file_picker.xml
         |   |   ├── download_manager.xml
         |   |   ├── filter_select.xml
         |   |   ├── get_sources.xml
+        |   |   ├── library_filter.xml
+        |   |   ├── library_select.xml
+        |   |   ├── locale_select.xml
         |   |   ├── manual_caching.xml
         |   |   ├── persistent_background.xml
         |   |   ├── playing_next.xml
         |   |   ├── provider_packages.xml
+        |   |   ├── rating.xml
+        |   |   ├── release_calendar.xml
+        |   |   ├── release_notes.xml
         |   |   ├── resolver.xml
+        |   |   ├── skip_outro.xml
+        |   |   ├── skip_segment.xml
         |   |   ├── sort_select.xml
         |   |   ├── source_select.xml
         |   |   └── still_watching.xml
